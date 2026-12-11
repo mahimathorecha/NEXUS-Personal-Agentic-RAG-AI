@@ -1,0 +1,8 @@
+﻿
+.venv/
+__pycache__/
+*.pyc
+/chroma_db/
+/chroma_db_partial_backup/
+/[Dd][Aa][Tt][Aa]/
+/models/*.joblib
